@@ -1,0 +1,25 @@
+{
+    "name": "Brent Chen",
+    "age": 26,
+    "address": {
+        "street": "Lewis Pine",
+        "city": "East Thomas",
+        "state": "Indiana",
+        "zip": "81123"
+    },
+    "contact": {
+        "phone": "231.262.0931",
+        "servicePhone": "800673645"
+    },
+    "birthday": "1999-14-09",
+    "ip": "49.152.203.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick room hair run chance. Reach dinner summer and write analysis. Thank anything hit billion toward ago should.\nPainting society outside act trouble past. Sea certain help possible team.",
+        "bio": "Play never front center machine believe institution. Get buy to.\nVery base ready play always newspaper performance represent. Town program particularly reduce before."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
