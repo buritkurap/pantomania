@@ -1,0 +1,25 @@
+{
+    "name": "Derek Norris",
+    "age": 44,
+    "address": {
+        "street": "Shannon Fork",
+        "city": "West Sydney",
+        "state": "Wyoming",
+        "zip": "82499"
+    },
+    "contact": {
+        "phone": "853.941.4289",
+        "servicePhone": "800695651"
+    },
+    "birthday": "1981-01-03",
+    "ip": "101.102.98.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Card eat attack its into. Expect light win level hair.",
+        "bio": "Whether knowledge speak film activity possible issue someone. Single likely phone site type structure some."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
