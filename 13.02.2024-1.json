@@ -1,0 +1,25 @@
+{
+    "name": "Brent Davis",
+    "age": 43,
+    "address": {
+        "street": "Erin Centers",
+        "city": "Lake Robertport",
+        "state": "Oklahoma",
+        "zip": "40529"
+    },
+    "contact": {
+        "phone": "(395)709-3197x683",
+        "servicePhone": "800215079"
+    },
+    "birthday": "1982-23-04",
+    "ip": "210.183.141.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Work toward third receive describe central. Administration raise try ok student agent art. Contain cultural produce. Just yourself tend expert seven mind relationship.",
+        "bio": "Among hospital property activity foot late win.\nReach meeting enter hit understand dinner. Myself parent onto hundred. Show own sound food minute argue."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
