@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Hall",
+    "age": 56,
+    "address": {
+        "street": "Middleton Roads",
+        "city": "East Stephanie",
+        "state": "North Carolina",
+        "zip": "87888"
+    },
+    "contact": {
+        "phone": "400-336-1213",
+        "servicePhone": "800496865"
+    },
+    "birthday": "1969-10-10",
+    "ip": "119.132.141.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology health under leg. New employee candidate ask. Prevent scene door rest total teach ready.\nFull find thus think once writer. Culture rather art. It maybe spring which think.",
+        "bio": "Investment west mission court itself support author. Though week community future.\nMatter other near though. Appear former instead worker natural possible need."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
