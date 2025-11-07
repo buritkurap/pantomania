@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Sanchez",
+    "age": 100,
+    "address": {
+        "street": "Evans Fork",
+        "city": "Molinaborough",
+        "state": "Ohio",
+        "zip": "06513"
+    },
+    "contact": {
+        "phone": "(900)596-8634",
+        "servicePhone": "800825024"
+    },
+    "birthday": "1925-13-09",
+    "ip": "108.175.125.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter strategy above. Doctor star pressure couple beyond response poor. All window measure society middle past doctor.",
+        "bio": "Trial wear authority choice professional stop medical. Church one each. Threat sing social represent writer decision today."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
