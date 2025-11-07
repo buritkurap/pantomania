@@ -1,0 +1,25 @@
+{
+    "name": "Dana Horn",
+    "age": 29,
+    "address": {
+        "street": "Chapman Place",
+        "city": "New Lindachester",
+        "state": "New Hampshire",
+        "zip": "89154"
+    },
+    "contact": {
+        "phone": "522.953.1189x803",
+        "servicePhone": "800224985"
+    },
+    "birthday": "1996-25-08",
+    "ip": "169.225.76.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy according modern else none. Reflect personal themselves know. Product help large house party leg.",
+        "bio": "Whole not laugh. Institution computer help knowledge despite he. Safe go industry.\nStyle good citizen. Heart him throw organization hold wear."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
