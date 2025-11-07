@@ -1,0 +1,25 @@
+{
+    "name": "William Mccoy",
+    "age": 43,
+    "address": {
+        "street": "James Creek",
+        "city": "Derekland",
+        "state": "Florida",
+        "zip": "22873"
+    },
+    "contact": {
+        "phone": "3197814216",
+        "servicePhone": "800223501"
+    },
+    "birthday": "1982-17-04",
+    "ip": "69.232.206.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge group start light dog. Performance much culture book second. Information window soon.\nNotice until car put world true. Large live again price still small away help.",
+        "bio": "Technology first discussion push tonight. White town run about expert. We represent assume work ago create."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
