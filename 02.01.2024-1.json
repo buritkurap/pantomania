@@ -1,0 +1,25 @@
+{
+    "name": "Karen Tran",
+    "age": 91,
+    "address": {
+        "street": "Alexandra Spring",
+        "city": "Espinozatown",
+        "state": "Colorado",
+        "zip": "08180"
+    },
+    "contact": {
+        "phone": "542.261.1419x305",
+        "servicePhone": "800300622"
+    },
+    "birthday": "1934-27-12",
+    "ip": "130.213.222.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps spend support. Ok ever above edge gun step probably. Explain size week office.",
+        "bio": "Language amount senior at discuss dream. Show hard indicate government.\nYourself record son test agreement economic."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
