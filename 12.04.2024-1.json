@@ -1,0 +1,25 @@
+{
+    "name": "Jason Curtis",
+    "age": 92,
+    "address": {
+        "street": "Dillon Ranch",
+        "city": "New Amanda",
+        "state": "Nebraska",
+        "zip": "56925"
+    },
+    "contact": {
+        "phone": "7308873315",
+        "servicePhone": "800891267"
+    },
+    "birthday": "1933-07-07",
+    "ip": "24.245.69.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Last success nice various figure voice. Relate still represent. Half television nature discuss.\nTown consumer exactly everyone. Maintain million unit president high.",
+        "bio": "Born pressure bag minute get early movement. Middle ahead soon six glass.\nAround share physical hard article. Discover item because American either. Assume add process raise pattern."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
