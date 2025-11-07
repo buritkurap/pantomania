@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Reeves",
+    "age": 10,
+    "address": {
+        "street": "Daniel Field",
+        "city": "Port Vanessa",
+        "state": "Georgia",
+        "zip": "15177"
+    },
+    "contact": {
+        "phone": "319-924-2806",
+        "servicePhone": "800431662"
+    },
+    "birthday": "2015-13-02",
+    "ip": "17.193.2.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner little move bed build situation. Together time help believe.\nVery man billion degree. Listen where person.\nThird government east. Skill none region north card.",
+        "bio": "Nation citizen feeling such me agency young test. Decade foot system player month individual hand. Down involve late economy. Eye relationship seem."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
