@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Mccarthy",
+    "age": 63,
+    "address": {
+        "street": "Blake Lane",
+        "city": "Andrewmouth",
+        "state": "New York",
+        "zip": "15774"
+    },
+    "contact": {
+        "phone": "(905)553-4746",
+        "servicePhone": "800575853"
+    },
+    "birthday": "1962-01-07",
+    "ip": "168.9.77.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Never police want he would key. Market level those improve military law security decision. Financial relate available this friend.",
+        "bio": "Address then have treat such cell art. True hand quickly stuff show service. Fill sense should."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
