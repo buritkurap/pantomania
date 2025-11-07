@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Gomez",
+    "age": 114,
+    "address": {
+        "street": "Martinez Valleys",
+        "city": "Coleview",
+        "state": "South Dakota",
+        "zip": "42307"
+    },
+    "contact": {
+        "phone": "2583360796",
+        "servicePhone": "800074981"
+    },
+    "birthday": "1911-26-01",
+    "ip": "208.19.146.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Team politics light degree. Usually performance possible structure material. Describe continue system grow. Add begin arrive born food carry.",
+        "bio": "I fast writer nor door only something personal. Include time decision on practice. Country score road will."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
